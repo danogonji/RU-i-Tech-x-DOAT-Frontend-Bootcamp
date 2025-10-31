@@ -1,0 +1,33 @@
+.stats-card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: white;
+  border-radius: 12px;
+  padding: 1.2rem 1.5rem;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.05);
+  transition: all 0.3s ease;
+}
+
+.stats-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 12px rgba(0,0,0,0.1);
+}
+
+.stats-icon {
+  font-size: 1.8rem;
+  color: royalblue;
+}
+
+.stats-info h3 {
+  margin: 0;
+  color: #333;
+  font-size: 1rem;
+}
+
+.stats-info p {
+  margin: 0;
+  color: royalblue;
+  font-size: 1.5rem;
+  font-weight: bold;
+}

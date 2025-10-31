@@ -1,0 +1,11 @@
+.user-page {
+  padding: 2rem;
+  background-color: #f8fafc;
+  flex: 1;
+  overflow-y: auto;
+}
+
+.user-page h2 {
+  color: royalblue;
+  margin-bottom: 1.5rem;
+}

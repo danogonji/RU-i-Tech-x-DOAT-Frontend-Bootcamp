@@ -1,0 +1,72 @@
+/* Register.css */
+
+.auth-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  background: #f5f7fb;
+  font-family: 'Inter', sans-serif;
+}
+
+.auth-container h2 {
+  color: #0d47a1; /* Primary Blue */
+  margin-bottom: 1.5rem;
+  font-size: 1.8rem;
+}
+
+.auth-form {
+  background: #ffffff;
+  padding: 2rem;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  width: 320px;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.auth-form input {
+  padding: 0.8rem 1rem;
+  border: 1px solid #cfd8dc;
+  border-radius: 6px;
+  font-size: 0.95rem;
+  transition: border 0.2s ease;
+}
+
+.auth-form input:focus {
+  border-color: #0d47a1;
+  outline: none;
+}
+
+.auth-form button {
+  background: #0d47a1;
+  color: #ffffff;
+  border: none;
+  padding: 0.9rem 1rem;
+  border-radius: 6px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.auth-form button:hover {
+  background: #08306b; /* Darker blue on hover */
+}
+
+.auth-container p {
+  margin-top: 1rem;
+  color: #333;
+  font-size: 0.95rem;
+}
+
+.auth-container a {
+  color: #0d47a1;
+  font-weight: 500;
+  text-decoration: none;
+}
+
+.auth-container a:hover {
+  text-decoration: underline;
+}
